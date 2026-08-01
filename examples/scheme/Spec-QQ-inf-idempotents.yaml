@@ -7,3 +7,4 @@ adjectives:
   reduced: [true, "Any element of this ring is of the form $f = \\sum_{i \\ge 0} a_i x_i$ with finitely many $a_i \\ne 0$. Then $f^n = \\sum_{i \\ge 0} a_i^n x_i$ being zero implies all $a_i = 0$, that is, $f = 0$."]
   finite-dimensional: [true]
   connected: [false, "The idempotent $x_1$ gives a non-trivial decomposition of the ring."]
+  jacobson: [true, "The ring is spanned over $\\QQ$ by $1$ and the $x_i$, so every element lies in a finite-dimensional $\\QQ$-subalgebra and is therefore integral over $\\QQ$. Hence every prime is maximal (Stacks 00GS), so the ring is Jacobson (Stacks 00G2) and so is its spectrum (Stacks 01P3)."]

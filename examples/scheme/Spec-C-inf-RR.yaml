@@ -6,4 +6,5 @@ adjectives:
   integral: [false, "The ring $\\mathcal{C}^\\infty(\\RR)$ contains zero divisors, e.g. let $f$ and $g$ be any smooth functions on $\\RR$ satisfying $f(-x) = g(x) = 0$ for $x \\ge 0$ and $f(1) = g(-1) = 1$, then $fg = 0$."]
   locally-noetherian: [false, "The ascending chain of ideals $I_n = \\{ f \\in \\mathcal{C}^\\infty(\\RR) \\mid f(x) = 0 \\textup{ for } |x| < 1/n \\}$ does not stabilize."]
   reduced: [true, "If $f^n = 0$ for some $f \\in \\mathcal{C}^\\infty(\\RR)$ and $n \\ge 1$, then $f$ must be $0$."]
+  jacobson: [false, "Let $J \\subset \\mathcal{C}^\\infty(\\RR)$ be the ideal of functions vanishing on a neighbourhood of $0$. The quotient is the local ring of germs at $0$, with maximal ideal the germs vanishing at $0$; it is reduced and not a field (the germ of $x$ is a nonzero non-unit), so its maximal ideal is not its only prime, and it is not Jacobson (Stacks 00G5). Since quotients of Jacobson rings are Jacobson (Stacks 00G9), $\\mathcal{C}^\\infty(\\RR)$ is not Jacobson."]
   
