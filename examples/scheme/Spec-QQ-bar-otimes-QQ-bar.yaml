@@ -8,3 +8,4 @@ adjectives:
   reduced: [true, "Any element $x \\in \\overline{\\QQ} \\otimes_\\QQ \\overline{\\QQ}$ is contained in $K \\otimes_\\QQ K \\cong K^n$ for some number field $K$ of degree $[K : \\QQ] = n$. Since all such $K^n$ are reduced, so is $\\overline{\\QQ} \\otimes_\\QQ \\overline{\\QQ}$."]
   locally-noetherian: false
   jacobson: [true, "Any element of $\\overline{\\QQ} \\otimes_\\QQ \\overline{\\QQ}$ lies in the image of $K \\otimes_\\QQ K$ for some number field $K$, a finite-dimensional $\\QQ$-algebra, so the ring is integral over $\\QQ$ and every prime is maximal (Stacks 00GS). Hence every prime is the intersection of the maximal ideals containing it, and the ring is Jacobson (Stacks 00G2, 01P3)."]
+  locally-factorial: [true, "The ring $\\overline{\\QQ} \\otimes_\\QQ \\overline{\\QQ}$ is reduced and of dimension $0$, so every prime is minimal and every local ring is a field, hence a UFD. See Stacks 00EU."]

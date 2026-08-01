@@ -8,3 +8,4 @@ adjectives:
   finite-dimensional: [true]
   connected: [false, "The idempotent $x_1$ gives a non-trivial decomposition of the ring."]
   jacobson: [true, "The ring is spanned over $\\QQ$ by $1$ and the $x_i$, so every element lies in a finite-dimensional $\\QQ$-subalgebra and is therefore integral over $\\QQ$. Hence every prime is maximal (Stacks 00GS), so the ring is Jacobson (Stacks 00G2) and so is its spectrum (Stacks 01P3)."]
+  locally-factorial: [true, "Every element lies in the finite-dimensional $\\QQ$-subalgebra spanned by $1$ and finitely many $x_i$, so the ring is integral over $\\QQ$ and therefore of dimension $0$ (Stacks 00OK). Being reduced as well, all of its local rings are fields (Stacks 00EU), hence UFDs."]
