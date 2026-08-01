@@ -5,3 +5,4 @@ adjectives:
   integral: [true, "The blowup can be covered by affine patches $\\Spec \\QQ[x, y, u] / (uy - x) \\cong \\Spec \\QQ[y, u]$ and $\\Spec \\QQ[x, y, v] / (vx - y) \\cong \\Spec \\QQ[x, v]$, both of which are integral."]
   regular: true
   quasi-compact: [true, "As it can be covered by two affine patches."]
+  quasi-affine: [false, "The exceptional divisor is $V(y) \\cong \\Spec \\QQ[u]$ in the first patch and $V(x) \\cong \\Spec \\QQ[v]$ in the second, glued along $u = v^{-1}$, so it is a closed subscheme $E \\cong \\PP^1_\\QQ$ with $\\Gamma(E, \\mathcal{O}_E) = \\QQ[u] \\cap \\QQ[v] = \\QQ$. Were the blowup an open subscheme of some $\\Spec A$, the composite $E \\to \\Spec A$ would be injective on points, but it corresponds to a ring map $A \\to \\QQ$ and so has a single point as image. See Stacks 01I1."]
