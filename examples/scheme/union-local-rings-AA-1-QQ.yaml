@@ -8,3 +8,4 @@ adjectives:
   finite-dimensional: [true, "Every $\\Spec \\mathcal{O}_{\\AA^1_\\QQ, x}$ is at most one-dimensional."]
   jacobson: [false, "For any closed point $x \\in \\AA^1_\\QQ$, the component $\\Spec \\mathcal{O}_{\\AA^1_\\QQ, x}$ is the spectrum of a DVR, which is not Jacobson."]
   separated: [true, "Each component is affine, hence separated; a disjoint union of separated schemes is separated."]
+  excellent: [true, "Each $\\mathcal{O}_{\\AA^1_\\QQ, x}$ is a localization of the finite type $\\QQ$-algebra $\\QQ[x]$, hence excellent, and these spectra form an open cover. See Stacks 07QU."]

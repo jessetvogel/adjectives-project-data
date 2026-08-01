@@ -9,3 +9,4 @@ adjectives:
   regular: [true, It is the spectrum of a field.]
   jacobson: [true, "The topological space is a single point, which is closed."]
   finite-dimensional: [true, Fields are zero-dimensional.]
+  excellent: [true, "Fields are excellent rings. See Stacks 07QW."]
