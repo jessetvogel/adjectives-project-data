@@ -3,3 +3,6 @@ name: $\Spec \overline{\QQ} \otimes_\QQ \overline{\QQ}$ with doubled point
 description: "Let $X = \\Spec \\overline{\\QQ} \\otimes_\\QQ \\overline{\\QQ}$, and let $U \\subset X$ be the open complement of the closed point of $X$ corresponding to the multiplication map $\\overline{\\QQ} \\otimes_\\QQ \\overline{\\QQ} \\to \\overline{\\QQ}$ given by $a \\otimes b \\mapsto ab$. Then glue two copies of $X$ along $U$ to obtain $X \\sqcup_U X$."
 adjectives:
   finite-dimensional: [true, "The scheme is zero-dimensional."]
+  quasi-compact: [true, "As $X = \\Spec \\overline{\\QQ} \\otimes_\\QQ \\overline{\\QQ}$ is affine, it is quasi-compact (Stacks 00E8), and $X \\sqcup_U X$ is covered by the two open copies of $X$; a finite union of quasi-compact opens is quasi-compact."]
+  connected: [false, "The element $\\tfrac{1}{2}(1 \\otimes 1 + i \\otimes i)$ is a non-trivial idempotent of $\\overline{\\QQ} \\otimes_\\QQ \\overline{\\QQ}$; taking it on each of the two copies of $X$ gives a non-trivial idempotent of $\\mathcal{O}(X \\sqcup_U X)$."]
+  locally-factorial: [true, "Every point has an open neighbourhood isomorphic to an open of $X = \\Spec \\overline{\\QQ} \\otimes_\\QQ \\overline{\\QQ}$. As $\\overline{\\QQ} \\otimes_\\QQ \\overline{\\QQ}$ is reduced of dimension $0$, every prime is minimal and every local ring is a field, hence a UFD. See Stacks 00EU."]
