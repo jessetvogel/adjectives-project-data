@@ -1,3 +1,6 @@
 type: scheme
 name: Hironaka's non-projective threefold
 description: "The variety as described in Example 3.4.1 on p. 443 of Algebraic Geometry by Hartshorne. Explicitly, take $X = \\PP^3_\\QQ$ with coordinates $(w:x:y:z)$, and take $C = \\{ y = z = 0 \\}$ and $D = \\{ z = 0, y^2 - wx - w^2 = 0 \\}$."
+adjectives:
+  connected: [true, "It is glued from two open subschemes, each obtained from an open subscheme of $\\PP^3_\\QQ$ by two successive blowups in curves and therefore integral, and these two opens meet. Hence it is irreducible, in particular connected. See Stacks 02ND."]
+  quasi-affine: [false, "It is proper over $\\QQ$, so $A = \\Gamma(X, \\mathcal{O}_X)$ is a finite-dimensional $\\QQ$-algebra and $\\Spec A$ is a finite discrete space. A quasi-affine scheme is an open subscheme of $\\Spec \\Gamma(X, \\mathcal{O}_X)$, which is impossible for an irreducible $3$-dimensional scheme. See Stacks 0BUG and 01P9."]

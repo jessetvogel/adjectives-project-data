@@ -7,3 +7,4 @@ adjectives:
   separated: [false]
   finite-dimensional: [true, "Every copy of $\\AA^1_\\QQ$ has dimension $1$."]
   quasi-compact: [false, "Call a point 'new' if it lies over a natural number and is not contained in $X_1$. Then any affine open can contain at most finitely many new points, otherwise its intersection with $X_1$ would not be open." ]
+  semi-separated: [true, "The affine opens $X_n$ cover the scheme, and for any finite set $S \\subset \\NN$ the intersection $\\bigcap_{i \\in S} X_i$ is $\\AA^1_\\QQ$ minus the rational points in $S$, hence affine. So the diagonal is affine. See Stacks 0BDX."]

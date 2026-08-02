@@ -6,4 +6,6 @@ adjectives:
   irreducible: [false, "Let $f(x) = g(-x) = 0$ for $x \\le 0$ and $f(x) = g(-x) = e^{-1/x^2}$ for $x > 0$. Then $fg \\in I$ while $f, g \\not\\in I$."]
   locally-noetherian: [false, "Let $I_\\varepsilon = \\{ f \\in R \\mid f(x) = 0 \\textup{ for all } |x| < \\varepsilon \\}$. Then $I_1 \\subsetneq I_{\\frac{1}{2}} \\subsetneq I_{\\frac{1}{3}} \\subsetneq \\cdots \\subset I$, so $R/I$ is not Noetherian."]
   reduced: [true, "If $f^n \\in I$ for some $f \\in \\mathcal{C}^\\infty(\\RR)$, then there exists some $\\varepsilon > 0$ such that $f^n(x) = 0$ for all $|x| < \\varepsilon$, but then also $f(x) = 0$ for all $|x| < \\varepsilon$, so $f \\in I$."]
+  normal: [false, "The ring $S = R_\\mathfrak{m}$ is local and is the local ring of $\\Spec S$ at the closed point, and it is not a domain: with $f(x) = g(-x) = 0$ for $x \\le 0$ and $f(x) = g(-x) = e^{-1/x^2}$ for $x > 0$ we have $fg \\in I$ while $f, g \\not\\in I$."]
+  connected: [true, "The ring $S = R_\\mathfrak{m}$ is local, and if $e \\in S$ is idempotent then $e (1 - e) = 0$ with $e$ or $1 - e$ a unit, so $e = 0$ or $e = 1$. Hence $\\Spec S$ has no non-trivial clopen subsets. See Stacks 00EE."]
   
