@@ -6,3 +6,4 @@ adjectives:
   quasi-compact: [false, "The open cover $U_i = \\{ x_i \\ne 0 \\}$, for $i = 1, 2, \\ldots$, does not have a finite subcover."]
   locally-noetherian: [false]
   finite-dimensional: [false]
+  locally-factorial: [true, "It is an open subscheme of $\\AA^\\infty_\\QQ$, so each of its local rings is a local ring of $\\AA^\\infty_\\QQ$, which is locally factorial."]
