@@ -7,3 +7,4 @@ adjectives:
   locally-noetherian: [false]
   finite-dimensional: [false]
   locally-factorial: [true, "It is an open subscheme of $\\AA^\\infty_\\QQ$, so each of its local rings is a local ring of $\\AA^\\infty_\\QQ$, which is locally factorial."]
+  jacobson: [false, "The ring $\\QQ[t]_{(t)}$ is countable, hence a quotient of $\\QQ[x_1, x_2, \\ldots]$ by a surjection sending $x_1 \\mapsto 1$, and therefore also a quotient of $\\QQ[x_1, x_2, \\ldots][1/x_1]$. A discrete valuation ring is not Jacobson (Stacks 00G5), so $\\QQ[x_1, x_2, \\ldots][1/x_1]$ is not Jacobson either (Stacks 00G9). This ring is $\\mathcal{O}(D(x_1))$ for the affine open $D(x_1) \\subset \\AA^\\infty_\\QQ \\setminus \\{0\\}$, so the scheme is not Jacobson (Stacks 01P4)."]
