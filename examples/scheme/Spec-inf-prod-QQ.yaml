@@ -7,5 +7,5 @@ adjectives:
   locally-noetherian: [false, "The ascending chain of ideals $I_1 \\subseteq I_2 \\subseteq \\cdots$ with $I_n = \\prod_{i = 1}^{n} \\QQ$ is not stationary."]
   reduced: [true, "The ring $\\prod_{i = 1}^{\\infty} \\QQ$ is reduced."]
   connected: [false, "The decomposition of rings $\\prod_{i = 1}^{\\infty} \\QQ \\cong \\QQ \\times \\prod_{i = 2}^{\\infty} \\QQ$ induces a decomposition of $\\Spec \\left( \\prod_{i = 1}^{\\infty} \\QQ \\right)$, which is therefore not connected."]
-  jacobson: [true, "An infinite product of fields is a Jacobson ring (Stacks 02CC): every $f \\in \\prod_{i} \\QQ$ is a unit times an idempotent $e$, so $R_f = R/(1 - e)$ is a quotient of $R$, and a maximal ideal of $R_f$ containing $\\mathfrak{p} R_f$ gives a maximal ideal of $R$ containing $\\mathfrak{p}$ and avoiding $f$."]
+  jacobson: [true, "An infinite product of fields is a Jacobson ring (Stacks 02CC)."]
   locally-factorial: [true, "A product of fields is absolutely flat (Stacks 092G), so every local ring of $\\prod_{i = 1}^\\infty \\QQ$ is a field (Stacks 092F), hence a UFD."]
