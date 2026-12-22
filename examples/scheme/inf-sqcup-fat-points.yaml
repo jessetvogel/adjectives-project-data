@@ -1,0 +1,11 @@
+type: scheme
+name: "$\\sqcup_{n = 1}^{\\infty} \\Spec \\QQ[x_1, \\ldots, x_n] / (x_1, \\ldots, x_n)^2$"
+description: "The disjoint union over $n \\ge 1$ of the fat points $Z_n = \\Spec \\QQ[x_1, \\ldots, x_n] / (x_1, \\ldots, x_n)^2$. The tangent space of $Z_n$ at its only point has dimension $n$."
+adjectives:
+  quasi-compact: [false, "The open cover $\\{ Z_n \\}_{n \\ge 1}$ does not admit a finite subcover."]
+  connected: [false, Any disjoint union of (non-empty) schemes is not connected.]
+  locally-noetherian: [true, "Every $Z_n$ is the spectrum of a finite-dimensional $\\QQ$-algebra."]
+  reduced: [false, "The element $x_1$ is nilpotent on every $Z_n$."]
+  separated: [true, A disjoint union of affine schemes is separated.]
+  cohen-macaulay: [true, "All local rings are Noetherian of dimension $0$, hence Cohen-Macaulay."]
+  finite-dimensional: [true, The underlying topological space is discrete.]

@@ -1,0 +1,13 @@
+type: morphism
+name: "$\\sqcup_{n = 1}^{\\infty} \\Spec \\QQ[x_1, \\ldots, x_n] / (x_1, \\ldots, x_n)^2$ to affine line with infinitely many origins"
+description: "The morphism which sends the fat point $Z_n = \\Spec \\QQ[x_1, \\ldots, x_n] / (x_1, \\ldots, x_n)^2$ to the $n$-th copy of the origin."
+with:
+  source: inf-sqcup-fat-points
+  target: AA-1-QQ-inf-origins
+adjectives:
+  finite: [true, "The $n$-th affine line contains only the $n$-th origin, so its inverse image is $Z_n$, which is finite over it. These affine lines cover the target."]
+  bundle-projective: [false, "Suppose the source is a closed subscheme of $\\PP(\\mathcal{E})$ over the target, with $\\mathcal{E}$ finite locally free. As the target is connected, $\\mathcal{E}$ has constant rank $r$. Restricting to the $n$-th origin, $Z_n$ is a closed subscheme of $\\PP^{r - 1}_\\QQ$ for every $n$. But the tangent space of $Z_n$ has dimension $n$, and the tangent spaces of $\\PP^{r - 1}_\\QQ$ at rational points have dimension $r - 1$, which is impossible for $n \\ge r$."]
+  universally-injective: [true, "It is injective, and all residue field extensions are trivial."]
+  surjective: [false, The points away from the origins do not lie in the image.]
+  open: [false, "The image is the set of origins, which is not open."]
+  unramified: [false, "The fiber $Z_n$ over the $n$-th origin is not reduced."]
