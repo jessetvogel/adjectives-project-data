@@ -4,6 +4,7 @@ with:
   source: inf-sqcup-Spec-QQ
   target: Spec-QQ
 adjectives:
+  nisnevich: [true, "It is étale, and the inclusion of one of the copies of the target is a section, so every point has a preimage with the same residue field."]
   etale: [true, "Locally, all copies of $\\Spec \\QQ \\to \\Spec \\QQ$ are étale."]
   injective: [false, All points map to the same point.]
   locally-of-finite-presentation: [true, "Locally, every copy of $\\Spec \\QQ  \\to \\Spec \\QQ$ is of finite presentation."]

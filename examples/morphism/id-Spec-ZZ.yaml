@@ -4,6 +4,7 @@ with:
   source: Spec-ZZ
   target: Spec-ZZ
 adjectives:
+  nisnevich: [true, "Isomorphisms are Nisnevich covers."]
   open-immersion: [true, Isomorphisms are open immersions.]
   closed-immersion: [true, Isomorphisms are closed immersions.]
   universally-homeomorphism: [true, Isomorphisms are universally homeomorphism.]

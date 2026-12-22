@@ -4,6 +4,7 @@ with:
   source: Spec-QQ-sqcup-Spec-QQ
   target: Spec-QQ
 adjectives:
+  nisnevich: [true, "It is étale, and the inclusion of one of the copies of the target is a section, so every point has a preimage with the same residue field."]
   flat: [true, Everything is flat over a field.]
   injective: [false, Both points map to the same point.]
   locally-of-finite-presentation: [true, "Follows from the presentation $\\Spec \\QQ \\sqcup \\Spec \\QQ \\cong \\Spec \\QQ[x] / (x^2 - 1)$."]

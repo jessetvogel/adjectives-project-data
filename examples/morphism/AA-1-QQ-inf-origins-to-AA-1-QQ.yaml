@@ -5,6 +5,7 @@ with:
   source: AA-1-QQ-inf-origins
   target: AA-1-QQ
 adjectives:
+  nisnevich: [true, "It is étale, and the inclusion of one of the copies of the target is a section, so every point has a preimage with the same residue field."]
   closed: [true, "The closed subsets of the source are either $\\varnothing$, the whole space, or a finite set of closed points, all of whose images are indeed closed in $\\AA^1_\\QQ$."]
   etale: [true, Being étale is local on the source.]
   injective: [false, All origins map to the same point.]
