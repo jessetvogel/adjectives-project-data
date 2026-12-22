@@ -5,6 +5,7 @@ with:
   source: AA-inf-QQ-double-origin
   target: AA-inf-QQ
 adjectives:
+  nisnevich: [true, "It is étale, and the inclusion of one of the copies of the target is a section, so every point has a preimage with the same residue field."]
   etale: [true, "Locally, it is the identity morphism, which is étale."]
   universally-closed: [true, "The source can be covered by finitely many opens $U_i$ ($U_1 = U_2 = \\AA^\\infty_\\QQ$) such that the restrictions $U_i \\to \\AA^\\infty_\\QQ$ are universally closed (in fact, they are the identity)."]
   surjective: [true]

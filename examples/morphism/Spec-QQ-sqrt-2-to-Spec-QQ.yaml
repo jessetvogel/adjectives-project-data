@@ -4,6 +4,7 @@ with:
   source: Spec-QQ-sqrt-2
   target: Spec-QQ
 adjectives:
+  nisnevich: [false, "The only point of the source has residue field $\\QQ[\\sqrt{2}]$, which is not $\\QQ$."]
   flat: [true, Everything is flat over a field.]
   closed-immersion: [false, "The map $\\QQ \\to \\QQ[\\sqrt{2}]$ is not surjective."]
   homeomorphism: [true, Both source and target consist of a single point.]

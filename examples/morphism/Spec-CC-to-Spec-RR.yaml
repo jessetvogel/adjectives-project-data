@@ -5,6 +5,7 @@ with:
   source: Spec-CC
   target: Spec-RR
 adjectives:
+  nisnevich: [false, "The only point of the source has residue field $\\CC$, which is not isomorphic to $\\RR$ over $\\RR$."]
   closed-immersion: [false, The map $\RR \to \CC$ is not surjective.]
   etale: [true, As $\CC$ is a finite separable field extension of $\RR$.]
   finite: [true, $\CC$ is finitely generated as $\RR$-module.]

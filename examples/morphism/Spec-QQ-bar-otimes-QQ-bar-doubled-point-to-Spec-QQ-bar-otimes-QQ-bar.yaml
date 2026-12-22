@@ -5,6 +5,7 @@ with:
   source: Spec-QQ-bar-otimes-QQ-bar-doubled-point
   target: Spec-QQ-bar-otimes-QQ-bar
 adjectives:
+  nisnevich: [true, "It is étale, and the inclusion of one of the copies of the target is a section, so every point has a preimage with the same residue field."]
   quasi-separated: [false]
   etale: [true, "Locally on the source, this morphism is the identity, which is étale."]
   surjective: [true, "Every point in the target has a preimage: the doubled point covers the base point, and every other point maps to itself."]

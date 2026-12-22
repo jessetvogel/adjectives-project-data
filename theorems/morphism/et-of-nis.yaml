@@ -1,0 +1,6 @@
+type: theorem
+name: Nisnevich covers are étale
+given: morphism f
+if: f nisnevich
+then: f etale
+description: By definition.
