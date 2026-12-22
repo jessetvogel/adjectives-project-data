@@ -1,0 +1,10 @@
+type: scheme
+name: spectrum of a non-excellent discrete valuation ring
+description: "Let $p$ be a prime, $k = \\FF_p(t_1, t_2, \\ldots)$ and let $A \\subset k \\llbracket x \\rrbracket$ be the ring of those power series $\\sum_{i \\ge 0} a_i x^i$ for which the field $k^p(a_0, a_1, a_2, \\ldots)$ is a finite extension of $k^p$. Then $A$ is a discrete valuation ring, and this scheme is $\\Spec A$. See https://stacks.math.columbia.edu/tag/00PB."
+adjectives:
+  affine: [true, By definition.]
+  integral: [true, "The ring $A$ is a subring of the domain $k \\llbracket x \\rrbracket$."]
+  regular: [true, "The ring $A$ is a discrete valuation ring (Stacks 00PB), hence regular."]
+  finite-dimensional: [true, A discrete valuation ring has dimension $1$.]
+  jacobson: [false, "The ring $A$ is a local domain of dimension $1$, so the zero ideal is not an intersection of maximal ideals."]
+  excellent: [false, "The ring $A$ is not Nagata (Stacks 09E1), but excellent rings are Nagata (Stacks 07QV)."]
